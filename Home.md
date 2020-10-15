@@ -9,6 +9,11 @@
 
 ## Objectives of the project
 ------
+Develop the pilot product for automated red flags and risk indicator monitoring tool in order to 
+- Translate the “red flag and risk indicators style” risk-based methodology into automated tools for the official monitoring;
+- Prove the concept that it is possible for the modern risk management process to be implemented in the Ukrainian procurement monitoring ecosystem;
+- Prove that the procurement process risks can be identified by applying automated red flags and risk indicators to the procurement e-data and then addressed by authorised state bodies;
+- Support auditors by enabling them to analyse sets of procurement procedures in various dimensions and effectively and quickly select procedures for monitoring. 
 
 ## Additional information
 ------
