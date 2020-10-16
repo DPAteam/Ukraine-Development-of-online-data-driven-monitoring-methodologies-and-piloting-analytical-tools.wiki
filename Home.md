@@ -2,7 +2,7 @@
 
 | Project name| Location   | Beneficiary  | Duration      |
 | :---       |     :---:  | :---         |:---           |
-| Ukraine: Development of online data-driven monitoring methodologies and piloting analytical and monitoring tools by the State Audit Service of Ukraine    | Ukraine|State Audit Service of Ukraine (SASU);<br/> Ministry for Development of Economy, Trade and Agriculture (MDETA);<br/> European Bank for Reconstruction and Development (EBRD) | 2018 – 2020|
+| Ukraine: Development of online data-driven monitoring methodologies and piloting analytical and monitoring tools by the State Audit Service of Ukraine    | Ukraine|[State Audit Service of Ukraine (SASU)](http://www.dkrs.gov.ua/kru/en/);<br/> [Ministry for Development of Economy, Trade and Agriculture (MDETA)](https://www.me.gov.ua/?lang=en-GB);<br/> [European Bank for Reconstruction and Development (EBRD)](https://www.ebrd.com/home) | 2018 – 2020|
 
 ## Background
 ------
