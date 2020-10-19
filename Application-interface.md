@@ -16,6 +16,6 @@ _Figures 3, 4, 5 Examples of analytics view_
 
 ![](https://github.com/DPAteam/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-and-moni/blob/main/Figures/Example%20of%20analytics%20view%201.png)
 
-<p align="center">
+<p>
   <img src="https://github.com/DPAteam/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-and-moni/blob/main/Figures/Example%20of%20analytics%20view%202.png" align="left" > <img src="https://github.com/DPAteam/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-and-moni/blob/main/Figures/Example%20of%20analytics%20view%203.png">
 </p>
