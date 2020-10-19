@@ -1,6 +1,8 @@
-## This page provides the view of the several elements of the developed analytical tool. This includes: The interface of the application working area, “Selection of procedures with risk indicators triggered” section and some examples of the graphical representation of the analytical information.
+## Development and implementation of front-end analytical tool
 
 ---
+
+This page provides the view of the several elements of the developed analytical tool. This includes: The interface of the application working area, “Selection of procedures with risk indicators triggered” section and some examples of the graphical representation of the analytical information.
 
 _Figure 1 Interface of the application working area_
 
@@ -14,4 +16,4 @@ _Figures 3, 4, 5 Examples of analytics view_
 
 ![](https://github.com/DPAteam/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-and-moni/blob/main/Figures/Example%20of%20analytics%20view%201.png)
 ![](https://github.com/DPAteam/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-and-moni/blob/main/Figures/Example%20of%20analytics%20view%202.png)
-![](https://github.com/DPAteam/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-and-moni/blob/main/Figures/Example%20of%20analytics%20view%202.png)
+![](https://github.com/DPAteam/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-and-moni/blob/main/Figures/Example%20of%20analytics%20view%203.png)
